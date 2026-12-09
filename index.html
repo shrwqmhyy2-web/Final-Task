@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صفحتي البحثية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar">
+      <div class="logo">صفحتي</div>
+      <a href="#about">نبذة عن الصفحة</a>
+    </nav>
+
+    <div class="hero-content">
+      <span class="tag">مشروع تصميم ويب</span>
+      <h1>مرحباً بكم في صفحتي</h1>
+      <p>صفحة ويب بسيطة ومنظمة، تم تصميمها باستخدام HTML وCSS وJavaScript.</p>
+      <button id="welcomeBtn" type="button">اضغط للترحيب</button>
+      <p id="welcomeMessage" class="welcome-message" aria-live="polite"></p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="about">
+      <h2>نبذة عن الصفحة</h2>
+      <p>
+        تهدف هذه الصفحة إلى عرض نموذج لتصميم صفحة ويب بطريقة واضحة وجذابة،
+        مع استخدام الألوان والخطوط والمسافات المناسبة لتسهيل القراءة.
+      </p>
+    </section>
+
+    <section class="cards-section">
+      <h2>مميزات الصفحة</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon">🎨</div>
+          <h3>تنسيق CSS</h3>
+          <p>ألوان متناسقة وخطوط واضحة وتوزيع منظم للعناصر.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">💻</div>
+          <h3>تصميم متجاوب</h3>
+          <p>تظهر الصفحة بشكل مناسب على الهاتف والكمبيوتر.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">✨</div>
+          <h3>تفاعل JavaScript</h3>
+          <p>أزرار تفاعلية تضيف حيوية وتجربة أفضل للزائر.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="interaction section">
+      <h2>جرّب التفاعل</h2>
+      <p>يمكنك تغيير لون خلفية الصفحة بالضغط على الزر التالي.</p>
+      <button id="colorBtn" class="secondary-btn" type="button">تغيير لون الخلفية</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>تم إنشاء هذه الصفحة باستخدام HTML وCSS وJavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
